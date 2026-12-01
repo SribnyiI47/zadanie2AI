@@ -1,0 +1,80 @@
+﻿ANALIZA AI – STATYSTYKI POSTACI RPG
+
+1. Wyniki programu przekazane do AI
+
+Dane początkowe:
+      postac     klasa  atak  obrona  wygrane
+0   Rycerz A  Wojownik    70      90        6
+1   Rycerz B  Wojownik    75      85        7
+2   Rycerz C  Wojownik    65      95        5
+3      Mag A       Mag    95      35        8
+4      Mag B       Mag   100      30        7
+5      Mag C       Mag    90      40        6
+6  Lucznik A   Lucznik    85      50        7
+7  Lucznik B   Lucznik    82      55        6
+8  Lucznik C   Lucznik    88      45        8
+
+Zadanie 1 - nazwy postaci:
+0     Rycerz A
+1     Rycerz B
+2     Rycerz C
+3        Mag A
+4        Mag B
+5        Mag C
+6    Lucznik A
+7    Lucznik B
+8    Lucznik C
+Name: postac, dtype: object
+
+Zadanie 2 - średni atak:
+83.33
+
+Zadanie 3 - największa liczba wygranych:
+8
+
+Zadanie 4 - średni atak po zmianie:
+86.67
+
+Zadanie 5 - minimum 7 wygranych:
+      postac     klasa  atak  obrona  wygrane
+1   Rycerz B  Wojownik    75      85        7
+3      Mag A       Mag    95      35        8
+4      Mag B       Mag   100      30        7
+6  Lucznik A   Lucznik    85      50        7
+8  Lucznik C   Lucznik    88      45        8
+
+Zadanie 6 - sortowanie według ataku:
+      postac     klasa  atak  obrona  wygrane
+4      Mag B       Mag   100      30        7
+3      Mag A       Mag    95      35        8
+5      Mag C       Mag    90      40        6
+8  Lucznik C   Lucznik    88      45        8
+6  Lucznik A   Lucznik    85      50        7
+7  Lucznik B   Lucznik    82      55        6
+1   Rycerz B  Wojownik    75      85        7
+0   Rycerz A  Wojownik    70      90        6
+2   Rycerz C  Wojownik    65      95        5
+
+Zadanie 7 - średni atak każdej klasy:
+klasa
+Lucznik     85.0
+Mag         95.0
+Wojownik    70.0
+Name: atak, dtype: float64
+
+Zadanie 8 - średni atak magów po zmianie:
+91.67
+
+2. Pytanie zadane AI
+
+Która klasa postaci wydaje się najsilniejsza na podstawie ataku, obrony i liczby wygranych walk? Zaproponuj jedną zmianę statystyk, która mogłaby poprawić balans gry.
+
+3. Odpowiedź AI (ChatGPT)
+
+Na podstawie danych początkowych Łucznik wydaje się najbardziej zrównoważoną i potencjalnie najsilniejszą klasą. Łucznicy mają średni atak 85, średnią obronę 50 i średnio 7 wygranych walk. Magowie mają wyższy średni atak (95), ale niższą obronę (35) i również średnio 7 wygranych. Wojownicy mają najwyższą średnią obronę (90), ale najniższy średni atak (70) i średnio 6 wygranych.
+
+Proponuję zwiększyć atak Rycerza C z 65 do 70, ponieważ ma najniższy atak i najmniej wygranych walk (5). Jest to niewielka zmiana, która może poprawić jego skuteczność bez dużej zmiany balansu gry. Skuteczność tej zmiany należałoby sprawdzić w kolejnych walkach. Bez informacji o zasadach walki i liczbie rozegranych pojedynków nie można jednoznacznie ustalić najsilniejszej klasy.
+
+4. Własny wniosek
+
+Zgadzam się z propozycją AI, ponieważ Rycerz C ma najsłabszy atak i najmniej wygranych walk. Zwiększenie jego ataku z 65 do 70 może poprawić jego szanse na wygraną i sprawić, że gra będzie bardziej zrównoważona.
